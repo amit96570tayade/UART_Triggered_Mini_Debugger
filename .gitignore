@@ -1,0 +1,4 @@
+# Files to Ignore
+*.o
+*.elf
+*.map
